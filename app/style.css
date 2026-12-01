@@ -1,0 +1,48 @@
+:root{--bg:#fff;--fg:#0a0a0a;--muted:#666;--line:#eaeaea;--card:#fafafa;--accent:#0070f3;--ok:#0a7d32;--okbg:#e8f7ee;--bad:#d1242f;--badbg:#fdecee;--r:12px;
+font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#0a0a0a;--fg:#ededed;--muted:#a1a1a1;--line:#262626;--card:#141414;--accent:#3291ff;--ok:#3fb950;--okbg:#0f2a17;--bad:#f85149;--badbg:#2d1214}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+body{margin:0;background:var(--bg);color:var(--fg);font-size:16px;line-height:1.4;padding-bottom:calc(72px + env(safe-area-inset-bottom))}
+.top{position:sticky;top:0;z-index:5;display:flex;align-items:center;justify-content:space-between;padding:calc(10px + env(safe-area-inset-top)) 16px 10px;background:var(--bg);border-bottom:1px solid var(--line)}
+.top h1{font-size:20px;margin:0}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+.icon{font-size:22px;padding:4px 8px}
+main{padding:16px;max-width:640px;margin:0 auto}
+.tabs{position:fixed;bottom:0;left:0;right:0;display:flex;border-top:1px solid var(--line);background:var(--bg);padding-bottom:env(safe-area-inset-bottom)}
+.tabs button{flex:1;padding:8px 0 10px;font-size:12px;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:2px}
+.tabs button span{font-size:20px}
+.tabs button.on{color:var(--accent);font-weight:600}
+.card{border:1px solid var(--line);border-radius:var(--r);background:var(--card);padding:14px;margin-bottom:12px}
+.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.list{border:1px solid var(--line);border-radius:var(--r);overflow:hidden;margin-bottom:12px}
+.list>*{display:flex;width:100%;text-align:left;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-bottom:1px solid var(--line)}
+.list>*:last-child{border-bottom:0}
+.muted{color:var(--muted);font-size:14px}
+.num{font-variant-numeric:tabular-nums;white-space:nowrap;color:var(--muted);font-size:14px}
+.bar{height:4px;background:var(--line);border-radius:2px;margin-top:6px;overflow:hidden}.bar i{display:block;height:100%;background:var(--accent)}
+.btn{display:block;width:100%;padding:13px;border-radius:10px;background:var(--fg);color:var(--bg);font-weight:600;text-align:center}
+.btn.sec{background:none;color:var(--fg);border:1px solid var(--line)}
+.btn+.btn{margin-top:8px}
+.big{font-size:32px;font-weight:700}
+.q-text{font-size:17px;font-weight:500;margin:4px 0 12px}
+.q-img{width:100%;border-radius:8px;border:1px solid var(--line);margin-bottom:12px;background:#fff}
+.opt{display:block;width:100%;text-align:left;padding:12px 14px;border:1px solid var(--line);border-radius:10px;margin-bottom:8px;background:var(--bg)}
+.opt.sel{border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}
+.opt.ok{background:var(--okbg);border-color:var(--ok)}
+.opt.bad{background:var(--badbg);border-color:var(--bad)}
+.pill{display:inline-block;padding:2px 8px;border-radius:99px;font-size:13px;border:1px solid var(--line)}
+.pill.ok{color:var(--ok);border-color:var(--ok)}.pill.bad{color:var(--bad);border-color:var(--bad)}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:12px}
+.dots button{width:30px;height:30px;border-radius:8px;border:1px solid var(--line);font-size:13px}
+.dots button.done{background:var(--card);font-weight:600}.dots button.cur{border-color:var(--accent);color:var(--accent)}
+.timer{font-variant-numeric:tabular-nums;font-weight:600}.timer.low{color:var(--bad)}
+label{display:block;font-size:13px;color:var(--muted);margin:10px 0 4px}
+input,textarea{width:100%;font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+.list>.check{justify-content:flex-start}
+.check{display:flex;gap:10px;align-items:flex-start}
+.check input{width:20px;height:20px;flex:none;margin:1px 0 0}
+.empty{text-align:center;padding:32px 12px;color:var(--muted)}
+.empty b{display:block;color:var(--fg);font-size:17px;margin-bottom:6px}
+h2{font-size:15px;margin:20px 0 8px;color:var(--muted);font-weight:600}
+.sheet{position:fixed;inset:0;background:#0006;display:flex;align-items:flex-end;z-index:20}
+.sheet>div{background:var(--bg);width:100%;border-radius:16px 16px 0 0;padding:16px 16px calc(16px + env(safe-area-inset-bottom))}
